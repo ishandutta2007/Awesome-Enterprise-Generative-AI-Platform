@@ -68,96 +68,96 @@ Contributions welcome! Open a PR to add or update entries. Keep descriptions fac
 
 ## 🛠️ Open-Source GitHub Projects
 
-*Sorted by GitHub Stars (descending). Click any star badge to view its stargazers.*
+*Sorted by GitHub_Stars (descending). Click any Stars_Badge to view its stargazers.*
 
-- **[Ollama (`ollama/ollama`)](https://github.com/ollama/ollama)** [![GitHub stars](https://img.shields.io/github/stars/ollama/ollama?style=social&color=white)](https://github.com/ollama/ollama/stargazers)  
+- **[Ollama (`ollama/ollama`)](https://github.com/ollama/ollama)** [![GitHub_Stars](https://img.shields.io/github/stars/ollama/ollama?style=social&color=white)](https://github.com/ollama/ollama/stargazers)  
   Leading local and self-hosted LLM runtime making it effortless to download, quantize, and serve open-weight models via a clean CLI and OpenAI-compatible REST API.
 
-- **[Dify (`langgenius/dify`)](https://github.com/langgenius/dify)** [![GitHub stars](https://img.shields.io/github/stars/langgenius/dify?style=social&color=white)](https://github.com/langgenius/dify/stargazers)  
+- **[Dify (`langgenius/dify`)](https://github.com/langgenius/dify)** [![GitHub_Stars](https://img.shields.io/github/stars/langgenius/dify?style=social&color=white)](https://github.com/langgenius/dify/stargazers)  
   Comprehensive open-source GenAI application and agentic workflow platform featuring a visual orchestration studio, RAG knowledge pipelines, model provider management, and LLMOps monitoring.
 
-- **[Open WebUI (`open-webui/open-webui`)](https://github.com/open-webui/open-webui)** [![GitHub stars](https://img.shields.io/github/stars/open-webui/open-webui?style=social&color=white)](https://github.com/open-webui/open-webui/stargazers)  
+- **[Open WebUI (`open-webui/open-webui`)](https://github.com/open-webui/open-webui)** [![GitHub_Stars](https://img.shields.io/github/stars/open-webui/open-webui?style=social&color=white)](https://github.com/open-webui/open-webui/stargazers)  
   Feature-rich, self-hosted open-source enterprise AI workspace offering SSO/RBAC governance, multi-model routing, RAG document libraries, MCP tools, and artifact rendering.
 
-- **[LangChain (`langchain-ai/langchain`)](https://github.com/langchain-ai/langchain)** [![GitHub stars](https://img.shields.io/github/stars/langchain-ai/langchain?style=social&color=white)](https://github.com/langchain-ai/langchain/stargazers)  
+- **[LangChain (`langchain-ai/langchain`)](https://github.com/langchain-ai/langchain)** [![GitHub_Stars](https://img.shields.io/github/stars/langchain-ai/langchain?style=social&color=white)](https://github.com/langchain-ai/langchain/stargazers)  
   Widely adopted open-source framework for building context-aware, reasoning, and agentic LLM applications with standardized tool calling, memory, and enterprise integrations.
 
-- **[llama.cpp (`ggml-org/llama.cpp`)](https://github.com/ggml-org/llama.cpp)** [![GitHub stars](https://img.shields.io/github/stars/ggml-org/llama.cpp?style=social&color=white)](https://github.com/ggml-org/llama.cpp/stargazers)  
+- **[llama.cpp (`ggml-org/llama.cpp`)](https://github.com/ggml-org/llama.cpp)** [![GitHub_Stars](https://img.shields.io/github/stars/ggml-org/llama.cpp?style=social&color=white)](https://github.com/ggml-org/llama.cpp/stargazers)  
   Ultra-portable C/C++ LLM inference engine enabling high-speed GGUF quantized model execution across CPUs, Apple Silicon, and heterogeneous GPUs with minimal dependencies.
 
-- **[vLLM (`vllm-project/vllm`)](https://github.com/vllm-project/vllm)** [![GitHub stars](https://img.shields.io/github/stars/vllm-project/vllm?style=social&color=white)](https://github.com/vllm-project/vllm/stargazers)  
+- **[vLLM (`vllm-project/vllm`)](https://github.com/vllm-project/vllm)** [![GitHub_Stars](https://img.shields.io/github/stars/vllm-project/vllm?style=social&color=white)](https://github.com/vllm-project/vllm/stargazers)  
   Flagship high-throughput, memory-efficient open-source LLM and VLM inference serving engine featuring PagedAttention, continuous batching, speculative decoding, and OpenAI-compatible APIs.
 
-- **[Unsloth (`unslothai/unsloth`)](https://github.com/unslothai/unsloth)** [![GitHub stars](https://img.shields.io/github/stars/unslothai/unsloth?style=social&color=white)](https://github.com/unslothai/unsloth/stargazers)  
+- **[Unsloth (`unslothai/unsloth`)](https://github.com/unslothai/unsloth)** [![GitHub_Stars](https://img.shields.io/github/stars/unslothai/unsloth?style=social&color=white)](https://github.com/unslothai/unsloth/stargazers)  
   High-efficiency open-source LLM fine-tuning library featuring hand-written Triton GPU kernels that accelerate LoRA/QLoRA training by 2x while reducing VRAM consumption by up to 70%.
 
-- **[LLaMA-Factory (`hiyouga/LLaMA-Factory`)](https://github.com/hiyouga/LLaMA-Factory)** [![GitHub stars](https://img.shields.io/github/stars/hiyouga/LLaMA-Factory?style=social&color=white)](https://github.com/hiyouga/LLaMA-Factory/stargazers)  
+- **[LLaMA-Factory (`hiyouga/LLaMA-Factory`)](https://github.com/hiyouga/LLaMA-Factory)** [![GitHub_Stars](https://img.shields.io/github/stars/hiyouga/LLaMA-Factory?style=social&color=white)](https://github.com/hiyouga/LLaMA-Factory/stargazers)  
   Comprehensive, unified open-source fine-tuning platform with a zero-code WebUI (`LLaMA Board`) supporting LoRA, QLoRA, full-parameter tuning, DPO, PPO, and ORPO across 100+ open-weight LLMs.
 
-- **[Docling (`docling-project/docling`)](https://github.com/docling-project/docling)** [![GitHub stars](https://img.shields.io/github/stars/docling-project/docling?style=social&color=white)](https://github.com/docling-project/docling/stargazers)  
+- **[Docling (`docling-project/docling`)](https://github.com/docling-project/docling)** [![GitHub_Stars](https://img.shields.io/github/stars/docling-project/docling?style=social&color=white)](https://github.com/docling-project/docling/stargazers)  
   IBM Research open-source AI document parser converting complex PDFs, DOCX, PPTX, tables, and scanned images into clean Markdown/JSON for high-accuracy enterprise RAG pipelines.
 
-- **[LiteLLM (`BerriAI/litellm`)](https://github.com/BerriAI/litellm)** [![GitHub stars](https://img.shields.io/github/stars/BerriAI/litellm?style=social&color=white)](https://github.com/BerriAI/litellm/stargazers)  
+- **[LiteLLM (`BerriAI/litellm`)](https://github.com/BerriAI/litellm)** [![GitHub_Stars](https://img.shields.io/github/stars/BerriAI/litellm?style=social&color=white)](https://github.com/BerriAI/litellm/stargazers)  
   Leading open-source AI gateway and proxy server providing a unified OpenAI-compatible API across 100+ cloud and self-hosted LLMs with virtual keys, spend tracking, and fallbacks.
 
-- **[LibreChat (`danny-avila/LibreChat`)](https://github.com/danny-avila/LibreChat)** [![GitHub stars](https://img.shields.io/github/stars/danny-avila/LibreChat?style=social&color=white)](https://github.com/danny-avila/LibreChat/stargazers)  
+- **[LibreChat (`danny-avila/LibreChat`)](https://github.com/danny-avila/LibreChat)** [![GitHub_Stars](https://img.shields.io/github/stars/danny-avila/LibreChat?style=social&color=white)](https://github.com/danny-avila/LibreChat/stargazers)  
   Customizable open-source enterprise AI chat platform supporting multi-provider endpoints, custom assistants, code interpreter, MCP servers, and OAuth/LDAP authentication.
 
-- **[Ray (`ray-project/ray`)](https://github.com/ray-project/ray)** [![GitHub stars](https://img.shields.io/github/stars/ray-project/ray?style=social&color=white)](https://github.com/ray-project/ray/stargazers)  
+- **[Ray (`ray-project/ray`)](https://github.com/ray-project/ray)** [![GitHub_Stars](https://img.shields.io/github/stars/ray-project/ray?style=social&color=white)](https://github.com/ray-project/ray/stargazers)  
   Leading open-source distributed compute engine scaling Python and GenAI workloads across multi-node GPU clusters for data curation (`Ray Data`), distributed training (`Ray Train`), and `Ray Serve`.
 
-- **[SGLang (`sgl-project/sglang`)](https://github.com/sgl-project/sglang)** [![GitHub stars](https://img.shields.io/github/stars/sgl-project/sglang?style=social&color=white)](https://github.com/sgl-project/sglang/stargazers)  
+- **[SGLang (`sgl-project/sglang`)](https://github.com/sgl-project/sglang)** [![GitHub_Stars](https://img.shields.io/github/stars/sgl-project/sglang?style=social&color=white)](https://github.com/sgl-project/sglang/stargazers)  
   Ultra-fast open-source serving framework for LLMs and VLMs featuring RadixAttention for automatic KV-cache prefix reuse, zero-overhead CPU scheduling, and structured JSON decoding.
 
-- **[Langfuse (`langfuse/langfuse`)](https://github.com/langfuse/langfuse)** [![GitHub stars](https://img.shields.io/github/stars/langfuse/langfuse?style=social&color=white)](https://github.com/langfuse/langfuse/stargazers)  
+- **[Langfuse (`langfuse/langfuse`)](https://github.com/langfuse/langfuse)** [![GitHub_Stars](https://img.shields.io/github/stars/langfuse/langfuse?style=social&color=white)](https://github.com/langfuse/langfuse/stargazers)  
   Flagship open-source LLM engineering and observability platform providing nested trace inspection, prompt version control, token/cost analytics, and dataset evaluation pipelines.
 
-- **[Qdrant (`qdrant/qdrant`)](https://github.com/qdrant/qdrant)** [![GitHub stars](https://img.shields.io/github/stars/qdrant/qdrant?style=social&color=white)](https://github.com/qdrant/qdrant/stargazers)  
+- **[Qdrant (`qdrant/qdrant`)](https://github.com/qdrant/qdrant)** [![GitHub_Stars](https://img.shields.io/github/stars/qdrant/qdrant?style=social&color=white)](https://github.com/qdrant/qdrant/stargazers)  
   High-performance open-source Rust vector search engine powering accurate hybrid semantic/lexical enterprise RAG pipelines with rich payload filtering and quantization.
 
-- **[Onyx / Danswer (`onyx-dot-app/onyx`)](https://github.com/onyx-dot-app/onyx)** [![GitHub stars](https://img.shields.io/github/stars/onyx-dot-app/onyx?style=social&color=white)](https://github.com/onyx-dot-app/onyx/stargazers)  
+- **[Onyx / Danswer (`onyx-dot-app/onyx`)](https://github.com/onyx-dot-app/onyx)** [![GitHub_Stars](https://img.shields.io/github/stars/onyx-dot-app/onyx?style=social&color=white)](https://github.com/onyx-dot-app/onyx/stargazers)  
   Premier open-source enterprise AI assistant and Glean alternative connecting 40+ workplace tools (Slack, Drive, Confluence, Jira, GitHub) while strictly enforcing document-level RBAC permissions.
 
-- **[MLflow (`mlflow/mlflow`)](https://github.com/mlflow/mlflow)** [![GitHub stars](https://img.shields.io/github/stars/mlflow/mlflow?style=social&color=white)](https://github.com/mlflow/mlflow/stargazers)  
+- **[MLflow (`mlflow/mlflow`)](https://github.com/mlflow/mlflow)** [![GitHub_Stars](https://img.shields.io/github/stars/mlflow/mlflow?style=social&color=white)](https://github.com/mlflow/mlflow/stargazers)  
   Enterprise-grade open-source MLOps and GenAI lifecycle platform offering experiment tracking, model registry, prompt engineering, LLM evaluation, and standardized serving.
 
-- **[Label Studio (`HumanSignal/label-studio`)](https://github.com/HumanSignal/label-studio)** [![GitHub stars](https://img.shields.io/github/stars/HumanSignal/label-studio?style=social&color=white)](https://github.com/HumanSignal/label-studio/stargazers)  
+- **[Label Studio (`HumanSignal/label-studio`)](https://github.com/HumanSignal/label-studio)** [![GitHub_Stars](https://img.shields.io/github/stars/HumanSignal/label-studio?style=social&color=white)](https://github.com/HumanSignal/label-studio/stargazers)  
   Versatile open-source data labeling and human-in-the-loop annotation platform for curating multimodal SFT, RLHF preference, and evaluation datasets.
 
-- **[Promptfoo (`promptfoo/promptfoo`)](https://github.com/promptfoo/promptfoo)** [![GitHub stars](https://img.shields.io/github/stars/promptfoo/promptfoo?style=social&color=white)](https://github.com/promptfoo/promptfoo/stargazers)  
+- **[Promptfoo (`promptfoo/promptfoo`)](https://github.com/promptfoo/promptfoo)** [![GitHub_Stars](https://img.shields.io/github/stars/promptfoo/promptfoo?style=social&color=white)](https://github.com/promptfoo/promptfoo/stargazers)  
   Popular open-source CLI and CI/CD evaluation framework for testing prompt regressions, benchmarking models side by side, and running automated red-teaming security scans.
 
-- **[Hugging Face TRL (`huggingface/trl`)](https://github.com/huggingface/trl)** [![GitHub stars](https://img.shields.io/github/stars/huggingface/trl?style=social&color=white)](https://github.com/huggingface/trl/stargazers)  
+- **[Hugging Face TRL (`huggingface/trl`)](https://github.com/huggingface/trl)** [![GitHub_Stars](https://img.shields.io/github/stars/huggingface/trl?style=social&color=white)](https://github.com/huggingface/trl/stargazers)  
   Industry-standard open-source library for post-training and aligning foundation models using Supervised Fine-Tuning (SFT), Direct Preference Optimization (DPO), GRPO, and PPO.
 
-- **[Kubeflow (`kubeflow/kubeflow`)](https://github.com/kubeflow/kubeflow)** [![GitHub stars](https://img.shields.io/github/stars/kubeflow/kubeflow?style=social&color=white)](https://github.com/kubeflow/kubeflow/stargazers)  
+- **[Kubeflow (`kubeflow/kubeflow`)](https://github.com/kubeflow/kubeflow)** [![GitHub_Stars](https://img.shields.io/github/stars/kubeflow/kubeflow?style=social&color=white)](https://github.com/kubeflow/kubeflow/stargazers)  
   CNCF open-source Cloud-Native AI/ML platform on Kubernetes automating distributed GPU training pipelines, hyperparameter tuning, and notebook workspaces.
 
-- **[TensorRT-LLM (`NVIDIA/TensorRT-LLM`)](https://github.com/NVIDIA/TensorRT-LLM)** [![GitHub stars](https://img.shields.io/github/stars/NVIDIA/TensorRT-LLM?style=social&color=white)](https://github.com/NVIDIA/TensorRT-LLM/stargazers)  
+- **[TensorRT-LLM (`NVIDIA/TensorRT-LLM`)](https://github.com/NVIDIA/TensorRT-LLM)** [![GitHub_Stars](https://img.shields.io/github/stars/NVIDIA/TensorRT-LLM?style=social&color=white)](https://github.com/NVIDIA/TensorRT-LLM/stargazers)  
   NVIDIA's high-performance open-source inference library compiling LLMs into optimized TensorRT engines with FP8/INT4 quantization and in-flight batching for Hopper/Blackwell GPUs.
 
-- **[Axolotl (`axolotl-ai-cloud/axolotl`)](https://github.com/axolotl-ai-cloud/axolotl)** [![GitHub stars](https://img.shields.io/github/stars/axolotl-ai-cloud/axolotl?style=social&color=white)](https://github.com/axolotl-ai-cloud/axolotl/stargazers)  
+- **[Axolotl (`axolotl-ai-cloud/axolotl`)](https://github.com/axolotl-ai-cloud/axolotl)** [![GitHub_Stars](https://img.shields.io/github/stars/axolotl-ai-cloud/axolotl?style=social&color=white)](https://github.com/axolotl-ai-cloud/axolotl/stargazers)  
   Developer-favorite YAML-driven open-source post-training framework streamlining multi-GPU DeepSpeed/FSDP fine-tuning, FlashAttention, packing, and alignment for open-weight models.
 
-- **[Arize Phoenix (`Arize-ai/phoenix`)](https://github.com/Arize-ai/phoenix)** [![GitHub stars](https://img.shields.io/github/stars/Arize-ai/phoenix?style=social&color=white)](https://github.com/Arize-ai/phoenix/stargazers)  
+- **[Arize Phoenix (`Arize-ai/phoenix`)](https://github.com/Arize-ai/phoenix)** [![GitHub_Stars](https://img.shields.io/github/stars/Arize-ai/phoenix?style=social&color=white)](https://github.com/Arize-ai/phoenix/stargazers)  
   Open-source AI observability and evaluation platform built on OpenTelemetry for debugging RAG retrieval quality, agent tool trajectories, and embedding drift.
 
-- **[Text Generation Inference (`huggingface/text-generation-inference`)](https://github.com/huggingface/text-generation-inference)** [![GitHub stars](https://img.shields.io/github/stars/huggingface/text-generation-inference?style=social&color=white)](https://github.com/huggingface/text-generation-inference/stargazers)  
+- **[Text Generation Inference (`huggingface/text-generation-inference`)](https://github.com/huggingface/text-generation-inference)** [![GitHub_Stars](https://img.shields.io/github/stars/huggingface/text-generation-inference?style=social&color=white)](https://github.com/huggingface/text-generation-inference/stargazers)  
   Hugging Face's production-ready Rust/Python toolkit for deploying and serving high-throughput open-weight LLMs with tensor parallelism and continuous batching.
 
-- **[NVIDIA NeMo Guardrails (`NVIDIA/NeMo-Guardrails`)](https://github.com/NVIDIA/NeMo-Guardrails)** [![GitHub stars](https://img.shields.io/github/stars/NVIDIA/NeMo-Guardrails?style=social&color=white)](https://github.com/NVIDIA/NeMo-Guardrails/stargazers)  
+- **[NVIDIA NeMo Guardrails (`NVIDIA/NeMo-Guardrails`)](https://github.com/NVIDIA/NeMo-Guardrails)** [![GitHub_Stars](https://img.shields.io/github/stars/NVIDIA/NeMo-Guardrails?style=social&color=white)](https://github.com/NVIDIA/NeMo-Guardrails/stargazers)  
   Open-source programmable safety toolkit enabling Colang-based topical, safety, and security guardrails for enterprise LLM applications.
 
-- **[KServe (`kserve/kserve`)](https://github.com/kserve/kserve)** [![GitHub stars](https://img.shields.io/github/stars/kserve/kserve?style=social&color=white)](https://github.com/kserve/kserve/stargazers)  
+- **[KServe (`kserve/kserve`)](https://github.com/kserve/kserve)** [![GitHub_Stars](https://img.shields.io/github/stars/kserve/kserve?style=social&color=white)](https://github.com/kserve/kserve/stargazers)  
   Cloud-native Kubernetes model inference platform providing serverless autoscaling, canary rollouts, and standardized vLLM/Triton serving runtimes.
 
-- **[Torchtune (`pytorch/torchtune`)](https://github.com/pytorch/torchtune)** [![GitHub stars](https://img.shields.io/github/stars/pytorch/torchtune?style=social&color=white)](https://github.com/pytorch/torchtune/stargazers)  
+- **[Torchtune (`pytorch/torchtune`)](https://github.com/pytorch/torchtune)** [![GitHub_Stars](https://img.shields.io/github/stars/pytorch/torchtune?style=social&color=white)](https://github.com/pytorch/torchtune/stargazers)  
   Official PyTorch-native open-source library for authoring, fine-tuning, quantizing, and evaluating LLMs with clean, modular, memory-efficient recipes.
 
-- **[Argilla (`argilla-io/argilla`)](https://github.com/argilla-io/argilla)** [![GitHub stars](https://img.shields.io/github/stars/argilla-io/argilla?style=social&color=white)](https://github.com/argilla-io/argilla/stargazers)  
+- **[Argilla (`argilla-io/argilla`)](https://github.com/argilla-io/argilla)** [![GitHub_Stars](https://img.shields.io/github/stars/argilla-io/argilla?style=social&color=white)](https://github.com/argilla-io/argilla/stargazers)  
   Open-source data curation and human-in-the-loop feedback platform (Scale AI alternative) for building high-quality SFT, RLHF preference, and evaluation datasets.
 
-- **[LLM Guard (`protectai/llm-guard`)](https://github.com/protectai/llm-guard)** [![GitHub stars](https://img.shields.io/github/stars/protectai/llm-guard?style=social&color=white)](https://github.com/protectai/llm-guard/stargazers)  
+- **[LLM Guard (`protectai/llm-guard`)](https://github.com/protectai/llm-guard)** [![GitHub_Stars](https://img.shields.io/github/stars/protectai/llm-guard?style=social&color=white)](https://github.com/protectai/llm-guard/stargazers)  
   Open-source security toolkit scanning LLM prompts and outputs to prevent prompt injection, jailbreaks, PII leakage, and toxic content.
 
 ---
@@ -186,4 +186,13 @@ Thank you for exploring **Awesome Enterprise Generative AI Platform**! If you fo
 
 ## ⚖️ Disclaimer
 
-This repository is an independent, community-curated resource for informational purposes only. Pricing, free tier limits, valuations, and GitHub star counts are subject to change; always verify current terms on official vendor websites.
+This repository is an independent, community-curated resource for informational purposes only. Pricing, free tier limits, valuations, and GitHub Stars_Counts are subject to change; always verify current terms on official vendor websites.
+
+## ⭐ Star History
+
+<a href="https://star-history.com/#ishandutta2007/Awesome-Enterprise-Generative-AI-Platform&Timeline" align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/ishandutta2007_Awesome-Enterprise-Generative-AI-Platform_growth.svg">
+    <img alt="Star History Chart" src="assets/ishandutta2007_Awesome-Enterprise-Generative-AI-Platform_growth.svg">
+  </picture>
+</a>
