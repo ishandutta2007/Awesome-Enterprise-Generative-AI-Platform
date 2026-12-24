@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[Databricks Mosaic AI](https://databricks.com)**  
-
-  End-to-end enterprise GenAI platform unified with Unity Catalog governance for custom foundation model training, fine-tuning, Vector Search, AI Gateway routing, and Mosaic AI Agent Framework.
-
-
-
-- **[OpenAI Platform & ChatGPT Enterprise](https://openai.com)**  
-
-  Enterprise generative AI platform offering SOC 2 Type II compliance, zero data retention, custom fine-tuning, Structured Outputs, Realtime APIs, and enterprise workspace governance.
-
-
-
-- **[Anthropic Claude for Enterprise](https://anthropic.com)**  
-
-  Enterprise AI platform renowned for large context windows, deep codebase and document analysis, Artifacts, Model Context Protocol (MCP) connectors, and strict data privacy controls.
-
-
-
-- **[Google Cloud Vertex AI](https://google.com)**  
-
-  Unified enterprise AI platform featuring Model Garden (150+ first-party and open models), supervised tuning, Grounding with enterprise data, Vertex AI Search, and Agent Builder.
-
-
-
-- **[Amazon Bedrock](https://amazon.com)**  
-
-  Fully managed AWS generative AI platform providing unified API access to top foundation models, custom model fine-tuning, Knowledge Bases for RAG, Bedrock Guardrails, and Agents.
-
-
-
-- **[Cohere](https://cohere.com)**  
-
-  Enterprise-grade generative AI platform delivering VPC-deployable Command models, multilingual Embed models, and Rerank retrieval engines engineered for data privacy and accuracy.
-
-
-
-- **[Scale AI (Scale GenAI Platform & Donovan)](https://scale.com)**  
-
-  Enterprise data-centric AI platform offering RLHF/preference dataset curation, automated model red-teaming/evaluations, and mission-critical enterprise agent deployment.
-
-
-
-- **[Writer](https://writer.com)**  
-
-  Full-stack enterprise generative AI platform uniting proprietary Palmyra LLMs, Knowledge Graph RAG, brand/compliance guardrails, and no-code AI Studio applications.
-
-
-
-- **[Hugging Face Enterprise Hub](https://huggingface.co)**  
-
-  Collaborative enterprise AI platform offering private model/dataset registries, SSO/RBAC governance, audit logs, ZeroGPU Spaces, and dedicated Inference Endpoints.
-
-
-
-- **[Palantir AIP (Artificial Intelligence Platform)](https://palantir.com)**  
-
-  Enterprise AI operating system binding commercial and open-weight LLMs directly to organizational Ontologies, live ERP/operational data, and granular role-based security governance.
+| Platform | Description | Starting Price | Free Tier / Trial Limits |
+| :--- | :--- | :--- | :--- |
+| **[Databricks Mosaic AI](https://databricks.com)** | End-to-end enterprise GenAI platform unified with Unity Catalog governance for custom foundation model training, fine-tuning, Vector Search, AI Gateway routing, and Mosaic AI Agent Framework. | Starts at **$0.07 per DBU** (Databricks Unit) + cloud infrastructure costs | **28-day free trial** (up to $400 in trial credits) + permanently free **Community Edition** (limited compute, no cloud integration) |
+| **[OpenAI Platform & ChatGPT Enterprise](https://openai.com)** | Enterprise generative AI platform offering SOC 2 Type II compliance, zero data retention, custom fine-tuning, Structured Outputs, Realtime APIs, and enterprise workspace governance. | **ChatGPT Business:** $20–$25/user/month (2-seat min); **Enterprise:** ~$45–$75/user/month (custom quote, ~150-seat min) | **No free trial** for Enterprise (custom PoC via sales); **ChatGPT Free** tier available for individuals with message caps |
+| **[Anthropic Claude for Enterprise](https://anthropic.com)** | Enterprise AI platform renowned for large context windows, deep codebase and document analysis, Artifacts, Model Context Protocol (MCP) connectors, and strict data privacy controls. | **Team:** $20/user/month (annual, 2-seat min); **Enterprise:** $20/seat/month (annual, 20-seat min) + API token usage | **Individual Free tier** ($0/month) with standard message limits and select models; no free trial for Team/Enterprise |
+| **[Google Cloud Vertex AI](https://google.com)** | Unified enterprise AI platform featuring Model Garden (150+ first-party and open models), supervised tuning, Grounding with enterprise data, Vertex AI Search, and Agent Builder. | Pay-as-you-go per token / node-hour (no flat subscription fee; Gemini APIs start from fractions of a cent per 1M tokens) | **$300 in free credits** for new GCP accounts valid for **90 days** (note: certain managed GenAI/partner models may be excluded) |
+| **[Amazon Bedrock](https://amazon.com)** | Fully managed AWS generative AI platform providing unified API access to top foundation models, custom model fine-tuning, Knowledge Bases for RAG, Bedrock Guardrails, and Agents. | Starts at **$0.035–$0.06 per 1M input tokens** (e.g., Amazon Nova Micro/Lite; no upfront fee) | **No permanent Always Free tier** for Bedrock tokens; new AWS accounts receive **$100–$200 in general AWS promotional credits** applicable to Bedrock |
+| **[Cohere](https://cohere.com)** | Enterprise-grade generative AI platform delivering VPC-deployable Command models, multilingual Embed models, and Rerank retrieval engines engineered for data privacy and accuracy. | Starts at **$0.0375 / 1M input tokens** & **$0.15 / 1M output tokens** (Command R7B) | **Free Trial API key** capped at **1,000 API calls/month** and **20 requests/minute** (non-commercial evaluation only) |
+| **[Scale AI (Scale GenAI Platform & Donovan)](https://scale.com)** | Enterprise data-centric AI platform offering RLHF/preference dataset curation, automated model red-teaming/evaluations, and mission-critical enterprise agent deployment. | Custom quote-only; enterprise contracts typically start in the **tens of thousands of dollars annually** (metered per task) | **No self-serve free trial**; evaluation requires a custom-scoped PoC or pilot via enterprise sales |
+| **[Writer](https://writer.com)** | Full-stack enterprise generative AI platform uniting proprietary Palmyra LLMs, Knowledge Graph RAG, brand/compliance guardrails, and no-code AI Studio applications. | **Starter:** $29/user/month (annual) or $39/user/month (monthly, up to 5 users); **Enterprise:** Custom annual quote | **14-day free trial** on the Starter plan (no credit card required); no permanent free tier |
+| **[Hugging Face Enterprise Hub](https://huggingface.co)** | Collaborative enterprise AI platform offering private model/dataset registries, SSO/RBAC governance, audit logs, ZeroGPU Spaces, and dedicated Inference Endpoints. | **Pro:** $9/month; **Team:** $20/user/month; **Enterprise Hub:** Custom / $500/user/month | **Permanent Free tier ($0/month)** with unlimited public repos and best-effort ZeroGPU/Spaces access |
+| **[Palantir AIP (Artificial Intelligence Platform)](https://palantir.com)** | Enterprise AI operating system binding commercial and open-weight LLMs directly to organizational Ontologies, live ERP/operational data, and granular role-based security governance. | Custom enterprise contracts (typically **$100,000+ to $1M+ annually** depending on Ontology/compute scale) | **No self-serve free trial**; **1–5 day AIP Bootcamps** available (frequently free/subsidized for qualified enterprise prospects) |
 
 
 
