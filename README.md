@@ -186,7 +186,7 @@ Thank you for exploring **Awesome Enterprise Generative AI Platform**! If you fo
 
 ## ⚖️ Disclaimer
 
-This repository is an independent, community-curated resource for informational purposes only. Pricing, free tier limits, valuations, and GitHub Stars_Counts are subject to change; always verify current terms on official vendor websites.
+This repository is an independent, community-curated resource for informational purposes only. Pricing, free tier limits, valuations, and GitHub_Stars_Counts are subject to change; always verify current terms on official vendor websites.
 
 ## ⭐ Star History
 
